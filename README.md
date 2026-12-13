@@ -15,9 +15,9 @@ Clinic software for doctors in India: live token queue patients follow from thei
 `Node.js` `SQLite` `Vanilla JS` `Docker` `Render`
 
 ## Tech I use
-**Languages:** TypeScript, JavaScript, SQL, HTML/CSS
-**Frontend:** React, Vite, Tailwind CSS
-**Backend:** Node.js, Express, REST APIs, webhooks
-**Data:** PostgreSQL, Supabase (Auth, Row Level Security), SQLite
-**AI:** LLM APIs (Groq / OpenAI-compatible), structured JSON output, prompt-injection defence
-**Tools:** Git, Vitest, Docker, Vercel, Render
+- **Languages:** TypeScript, JavaScript, SQL, HTML/CSS
+- **Frontend:** React, Vite, Tailwind CSS
+- **Backend:** Node.js, Express, REST APIs, webhooks
+- **Data:** PostgreSQL, Supabase (Auth, Row Level Security), SQLite
+- **AI:** LLM APIs (Groq / OpenAI-compatible), structured JSON output, prompt-injection defence
+- **Tools:** Git, Vitest, Docker, Vercel, Render
