@@ -21,3 +21,6 @@ Clinic software for doctors in India: live token queue patients follow from thei
 - **Data:** PostgreSQL, Supabase (Auth, Row Level Security), SQLite
 - **AI:** LLM APIs (Groq / OpenAI-compatible), structured JSON output, prompt-injection defence
 - **Tools:** Git, Vitest, Docker, Vercel, Render
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/harish-choudhary-514906356)
