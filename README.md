@@ -10,7 +10,7 @@ Full-stack and AI developer, 3rd-year BCA student in India (IST, UTC+5:30). I bu
 AI lead qualification SaaS for small marketing agencies. Scores enquiries 0–100 with the reasoning shown, drafts replies and follow-ups, and pulls leads in from Google Ads, Meta lead ads and WhatsApp through signed webhooks.
 `React 19` `TypeScript` `Express 5` `Supabase (Postgres + RLS)` `Groq LLM` `Zod` `Vitest` `Vercel` `Render`
 
-### [Nabz OPD Desk](https://github.com/harishchoudhary10354-netizen/nabz)
+### [Nabz OPD Desk](https://github.com/harishchoudhary10354-netizen/nabz) · [Live demo](https://nabz-demo-ks5p.onrender.com)
 Clinic software for doctors in India: live token queue patients follow from their phone, printable prescriptions, WhatsApp follow-up reminders and daily collection reports.
 `Node.js` `SQLite` `Vanilla JS` `Docker` `Render`
 
